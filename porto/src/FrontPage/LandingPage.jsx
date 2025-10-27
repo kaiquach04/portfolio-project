@@ -1,0 +1,19 @@
+import { useState } from 'react'
+import Magnet from '../assets/Magnet.jsx'
+import '../App.css'
+
+function LandingPage({  onButtonClick, isLoading = false }) {
+    return (
+        <>
+            <Magnet padding={50} disabled={isLoading} magnetStrength={2}>
+                <button class="large-button-trans"
+                onClick={onButtonClick}
+                disabled={isLoading}
+                aria-busy={isLoading}>
+                    {isLoading ? "Loading..." : "Click Here"}</button>
+            </Magnet>
+        </>
+    )
+}
+
+export default LandingPage
