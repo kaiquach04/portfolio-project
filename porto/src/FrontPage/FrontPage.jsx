@@ -14,10 +14,10 @@ function FrontPage() {
     
     const handleButtonClick = () => {
         setCurrentStage(stages.LOADING);
-        // Simulate loading time
+        // Display loading for a few secs then switch to main 
         setTimeout(() => {
             setCurrentStage(stages.LANDING);
-        }, 2000); // 2 seconds loading time
+        }, 3000); // set time (1000 ms = 1 sec)
     };
     const renderContent = () => {
         switch (currentStage){
