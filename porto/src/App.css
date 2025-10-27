@@ -40,3 +40,12 @@
 .read-the-docs {
   color: #888;
 }
+
+.large-button-trans {
+  background-color: transparent;
+  border: 2px solid #060303;
+  color: #000000;
+  padding: 10px 20px;
+  font-size: 40px;
+  font-family: 'Courier New', Courier, monospace;
+}
