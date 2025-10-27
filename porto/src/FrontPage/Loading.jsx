@@ -1,14 +1,37 @@
-import { useState } from 'react'
+import { useEffect, useRef } from 'react'
 import '../App.css'
-
+import './Circle.css'
+import { gsap } from 'gsap'
 function Loading() {
+    const containerRef = useRef(null)
+
+    useEffect(() => {
+        const context = gsap.context(() => {
+            const balls = gsap.utils.toArray(".ball");
+            balls.forEach((ball, i) => {
+                gsap.to(ball, {
+                    y: 30,
+                    duration: 0.6,
+                    yoyo: true,
+                    repeat: -1,
+                    ease: "sine.inOut",
+                    delay: i * 0.2
+                })
+            })   
+    }, containerRef)
+
+    return () => context.revert()
+    }, [])
+
     return (
         <>
-        <div className="loading-container">
-            <h1>Digging in yo butt</h1>
-        </div>
+            <svg viewBox='0 0 200 100' className="bouncing-balls" ref={containerRef}>
+                <circle className="ball red" cx="50" cy="50" r="10"/>
+                <circle className="ball blue" cx="90" cy="50" r="10"/>   
+                <circle className="ball green" cx="130" cy="50" r="10"/>      
+            </svg>
         </>
-    )
-    }
+        )
+}
 
 export default Loading
