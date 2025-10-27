@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import Magnet from '../assets/Magnet.jsx'
 import LandingPage from './LandingPage.jsx'
+import Loading from './Loading.jsx'
 
 const stages = {
     LANDING: 'landing',
@@ -15,14 +16,17 @@ function FrontPage() {
         setCurrentStage(stages.LOADING);
         // Simulate loading time
         setTimeout(() => {
-            setCurrentStage(stages.MAIN);
+            setCurrentStage(stages.LANDING);
         }, 2000); // 2 seconds loading time
     };
     const renderContent = () => {
         switch (currentStage){
             case stages.LANDING:
-                return <LandingPage/>;
-            
+                console.log("Landing Page Rendered");
+                return <LandingPage onButtonClick={handleButtonClick} />;
+            case stages.LOADING:
+                console.log("Loading Page Rendered");
+                return <Loading />;
         }
     };
 
