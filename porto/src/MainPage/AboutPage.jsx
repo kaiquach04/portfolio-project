@@ -4,9 +4,9 @@ import '../App.css'
 function AboutPage() {
     return (
         <>
-            <div>
-            HELLO
-            </div>
+            <h1>
+                HELLO
+            </h1>
         </>
     )
 }
