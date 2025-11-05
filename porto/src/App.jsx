@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import './App.css'
 import { Routes, Route } from 'react-router-dom'
-import FrontPage from './FrontPage/FrontPage.jsx'
-import About from './FrontPage/AboutPage.jsx'
+import FrontPage from './LoadingPage/FrontPage.jsx'
+import About from './MainPage/AboutPage.jsx'
 function App() {
   document.title = 'Kai Quach | Portfolio'
 

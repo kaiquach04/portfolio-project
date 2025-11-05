@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import '../App.css'
 import './Circle.css'
 import { gsap } from 'gsap'
+
 function Loading() {
     const containerRef = useRef(null)
 
@@ -27,7 +28,7 @@ function Loading() {
         <>
             <svg viewBox='0 0 200 100' className="bouncing-balls" ref={containerRef}>
                 <circle className="ball green" cx="50" cy="50" r="10"/>
-                <circle className="ball blue" cx="100" cy="50" r="10"/>   
+                <circle className="ball pink" cx="100" cy="50" r="10"/>   
                 <circle className="ball purp" cx="150" cy="50" r="10"/>      
             </svg>
         </>
