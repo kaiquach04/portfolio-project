@@ -2,17 +2,16 @@ import { useState } from 'react'
 import './App.css'
 import { Routes, Route } from 'react-router-dom'
 import FrontPage from './FrontPage/FrontPage.jsx'
+import About from './FrontPage/AboutPage.jsx'
 function App() {
-  document.title = 'Kai Q - Portfolio'
+  document.title = 'Kai Quach | Portfolio'
 
   return (
     <>
     <div className="app-container">
-      {/* <Navbar /> */}
       <Routes>
         <Route path="/" element={<FrontPage />} />
-
-      {/* Include routes for other pages */}
+        <Route path="/About" element={<About />} />
         {/* <Route path="/projects" element={<ProjectsPage />} /> */}
       </Routes>
       </div>
