@@ -26,11 +26,13 @@ function Loading() {
 
     return (
         <>
-            <svg viewBox='0 0 200 100' className="bouncing-balls" ref={containerRef}>
-                <circle className="ball green" cx="50" cy="50" r="10"/>
-                <circle className="ball pink" cx="100" cy="50" r="10"/>   
-                <circle className="ball purp" cx="150" cy="50" r="10"/>      
-            </svg>
+            <div className="center-screen">
+                <svg viewBox='0 0 200 100' className="bouncing-balls" ref={containerRef} >
+                    <circle className="ball green" cx="50" cy="50" r="10"/>
+                    <circle className="ball pink" cx="100" cy="50" r="10"/>   
+                    <circle className="ball purp" cx="150" cy="50" r="10"/>      
+                </svg>
+            </div>
         </>
         )
 }

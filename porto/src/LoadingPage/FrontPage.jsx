@@ -8,18 +8,21 @@ const stages = {
     MAIN: 'main'
 }
 
-function FrontPage() {
+function FrontPage({ onNavbarToggle}) {
     const [currentStage, setCurrentStage] = useState(stages.LANDING);
     const timerRef = useRef(null);
 
     useEffect(() => {
         if (sessionStorage.getItem('Loaded') === '1'){
             setCurrentStage(stages.MAIN)
+            onNavbarToggle?.(true);
+        } else {
+            onNavbarToggle?.(false);
         }
         return () => {
             if (timerRef.current) clearTimeout(timerRef.current);
         };
-    }, []);
+    }, [onNavbarToggle]);
 
     const handleButtonClick = () => {
         setCurrentStage(stages.LOADING); 
@@ -27,6 +30,7 @@ function FrontPage() {
         setTimeout(() => {
             sessionStorage.setItem('Loaded', '1') // remembers that loaded has occurred
             setCurrentStage(stages.MAIN);
+            onNavbarToggle?.(true);
         }, 3000); // set time (1000 ms = 1 sec)
     };
     
@@ -38,7 +42,8 @@ function FrontPage() {
                 return <Loading />;
             case stages.MAIN:
                 return <About />;
-
+            default:
+                return null;
         }
     };
 
