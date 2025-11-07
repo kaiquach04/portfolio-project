@@ -8,7 +8,7 @@ const stages = {
     MAIN: 'main'
 }
 
-function FrontPage({ onNavbarToggle}) {
+function FrontPage({ onNavbarToggle }) {
     const [currentStage, setCurrentStage] = useState(stages.LANDING);
     const timerRef = useRef(null);
 
