@@ -1,3 +1,3 @@
 # portfolio-project
 
-This is a project that I've been wanting to get into for quite sometime! I'm not a very solid web dev so my goal is to learn full-stack and get better at it!
+My portfolio website that I've been working on for quite some time. I'm not very good at being creative but I hope you like it.
