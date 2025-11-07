@@ -1,0 +1,127 @@
+.navbar-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid #000000;
+  background-color: #4E604E;
+  backdrop-filter: blur(8px);
+  width: 100%;
+}
+
+.navbar-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.navbar-content {
+  position: relative;
+  display: flex;
+  height: 64px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-logo {
+  color: #857868;
+  text-decoration: none;
+  transition: color 0.3s;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.navbar-logo:hover {
+  color: #756859;
+}
+
+.logo-text {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.navbar-links {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: none;
+  align-items: center;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .navbar-links {
+    display: flex;
+  }
+}
+
+.nav-link {
+  border-radius: 12px;
+  border: 1px solid;
+  padding: 6px 12px;
+  font-size: 0.875rem;
+  text-decoration: none;
+  transition: all 0.3s ease-out;
+}
+
+.navbar-socials {
+  display: none;
+  align-items: center;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .navbar-socials {
+    display: flex;
+  }
+}
+
+.social-link {
+  color: #9da5b4;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.social-link:hover {
+  color: #d4bfff;
+}
+
+.mobile-menu-btn {
+  display: block;
+  border-radius: 12px;
+  border: 1px solid #2b3240;
+  padding: 8px;
+  background: transparent;
+  color: #9da5b4;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+@media (min-width: 768px) {
+  .mobile-menu-btn {
+    display: none;
+  }
+}
+
+.mobile-menu-btn:hover {
+  border-color: #d4bfff;
+}
+
+.mobile-nav {
+  display: grid;
+  gap: 0.5rem;
+  padding-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .mobile-nav {
+    display: none;
+  }
+}
+
+.mobile-nav-link {
+  border-radius: 12px;
+  border: 1px solid;
+  background-color: rgba(31, 36, 48, 0.8);
+  padding: 8px 12px;
+  text-decoration: none;
+  transition: all 0.5s ease-out;
+}
