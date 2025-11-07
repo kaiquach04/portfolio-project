@@ -37,7 +37,7 @@ function Navbar() {
       <div className="navbar-container">
         <div className="navbar-content">
           {/* Left: Logo */}
-          <Link to="/" className="navbar-logo" aria-label="Kai Q">
+          <Link to="/about" className="navbar-logo" aria-label="Kai Q">
             <span className="logo-text">KQ</span>
           </Link>
 
@@ -72,7 +72,7 @@ function Navbar() {
             <a href="https://github.com/kaiquach04" target="_blank" rel="noreferrer" className="social-link git">
               <Github size={20} />
             </a>
-            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noreferrer" className="social-link linked">
+            <a href="https://linkedin.com/in/kai-quach" target="_blank" rel="noreferrer" className="social-link linked">
               <Linkedin size={20} />
             </a>
             <a href="https://instagram.com/kaiquach_" target="_blank" rel="noreferrer" className="social-link insta">
