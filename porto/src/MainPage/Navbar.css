@@ -23,7 +23,7 @@
 }
 
 .navbar-logo {
-  color: #857868;
+  color: #E9DBC4;
   text-decoration: none;
   transition: color 0.3s;
   font-weight: bold;
@@ -31,7 +31,7 @@
 }
 
 .navbar-logo:hover {
-  color: #756859;
+  color: #d4bfff;
 }
 
 .logo-text {
@@ -60,6 +60,7 @@
   font-size: 0.875rem;
   text-decoration: none;
   transition: all 0.3s ease-out;
+  font-weight: bold;
 }
 
 .navbar-socials {
@@ -75,13 +76,20 @@
 }
 
 .social-link {
-  color: #9da5b4;
+  color: #E9DBC4;
   text-decoration: none;
   transition: color 0.3s;
 }
 
-.social-link:hover {
-  color: #d4bfff;
+.social-link:hover.insta {
+  color: #C13584;
+}
+
+.social-link:hover.linked{
+  color: #0a66c2;
+}
+.social-link:hover.git {
+  color: #2dba4e;
 }
 
 .mobile-menu-btn {
