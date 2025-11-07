@@ -1,0 +1,131 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(0, 0, 0, 0.87);
+  background-color: #f0e5d1;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --layout-pad: 1rem;
+  --container: 1280px;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* ----- Boxes to stay within navbar ---- */
+
+.page-container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--layout-pad);
+  box-sizing: border-box;
+}
+
+.page-container h1 {
+  font-family: "Courier Prime", Courier, monospace;
+  font-size: 48px;
+  margin-top: 0;
+  font-weight: 600;
+}
+
+.page-container h2 {
+  font-family: "Courier Prime", Courier, monospace;
+  font-size: 32px;
+  margin-top: 0;
+  font-weight: 500;
+}
+
+.page-container p{
+  font-family: "Courier Prime", Courier, monospace;
+  font-size: 24px;
+  line-height: normal;
+}
+
+.with-navbar-offset {
+  padding-top: 101px;
+}
+
+.text-alignment{
+  line-height:50%;
+}
+.narrow-column{
+  width: 100%;
+  max-width: 611px;
+  margin-right: auto;
+}
+
+
+/* ----- Boxes to stay within navbar ---- */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: initial;
+}
+
+.center-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.large-button-trans {
+  background-color: transparent;
+  border: 2px solid #060303;
+  color: #000000;
+  padding: 10px 20px;
+  font-size: 40px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}

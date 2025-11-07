@@ -1,11 +1,8 @@
 import React, { useMemo, useState } from "react";
 import { Menu, X, Github, Linkedin, Instagram } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
-import "./Navbar.css";
-
+import "../css/Navbar.css";
 const buttonColors = [
-  { border: "#D9C8AC", text: "#D9C8AC" },
-  { border: "#D9C8AC", text: "#D9C8AC" },
   { border: "#D9C8AC", text: "#D9C8AC" },
 ];
 
@@ -17,7 +14,8 @@ function Navbar() {
     () => [
       { label: "About", href: "/about" },
       { label: "Projects", href: "/projects" },
-      { label: "Experience", href: "/experience" }
+      { label: "Experience", href: "/experience" },
+      { label: "Education", href: "/education"}
     ],
     []
   );

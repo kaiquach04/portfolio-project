@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import Magnet from '../assets/Magnet.jsx'
-import '../App.css'
+import '../css/styles.css'
 function LandingPage({  onButtonClick, isLoading = false }) {
     return (
         <>

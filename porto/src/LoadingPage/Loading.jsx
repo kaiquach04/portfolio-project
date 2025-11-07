@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
-import '../App.css'
-import './Circle.css'
+import '../css/styles.css'
+import '../css/Circle.css'
 import { gsap } from 'gsap'
 
 function Loading() {
