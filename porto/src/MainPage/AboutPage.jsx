@@ -14,16 +14,16 @@ function AboutPage() {
                     </h2>
                 </div>
                 <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam  efficitur massa sed placerat viverra. 
-                    Morbi tristique erat ac sem  rhoncus, eu maximus ante porttitor. Vestibulum a massa vitae diam semper molestie. 
-                    Ut pretium tristique consectetur. Praesent finibus ante  magna, ut sollicitudin dui mollis sed. Pellentesque ac ornare metus.  
-                    Fusce laoreet nibh at iaculis lobortis. Pellentesque imperdiet commodo  sem, eget lobortis diam. 
+                    I'm Kai Quach, an undergraduate student in Computer Science with a minor in Cybersecurity at Iowa
+                    State University. My current focus in my career is software engineering and cybersecurity, but I'd love to learn more about
+                    embedded systems. Right now, I am strengthening my skills in backend development while slowly expanding that into
+                    full-stack work, especially improving my frontend skills to become more versatile.
                 </p>
                 <p>
-                    In hac habitasse platea dictumst. Vestibulum  posuere ipsum sollicitudin pulvinar aliquet. Donec congue, dui id  
-                    vestibulum maximus, sapien erat tincidunt tellus, eu bibendum nulla  tortor id ante. Vestibulum tellus mi,
-                    placerat posuere condimentum eu,  tempus sit amet metus. Nam ligula dolor, malesuada vitae ultrices quis,  
-                    iaculis iaculis odio. Phasellus rhoncus imperdiet nunc in faucibus.
+                    Beyond my academics and technical work, I love playing video games, badminton, hanging out with my family, and finding new hobbies!
+                </p>
+                <p>
+                    On this site, you'll find information on what I've done so far career-wise, along with some things I added for fun :D
                 </p>
             </div>
             <div className='narrow-column image-column'>
