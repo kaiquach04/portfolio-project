@@ -4,7 +4,7 @@ import { Routes, Route, useLocation } from 'react-router-dom'
 import FrontPage from './LoadingPage/FrontPage.jsx'
 import About from './MainPage/AboutPage.jsx'
 import Navbar from './MainPage/Navbar.jsx'
-
+import ProjectsPage from './MainPage/ProjectsPage.jsx'
 
 function App() {
   document.title = 'Kai Quach | Portfolio'
@@ -20,7 +20,7 @@ function App() {
       <Routes>
         <Route path="/" element={<FrontPage onNavbarToggle={setShowNavbar} />} />
         <Route path="/about" element={<About />} />
-        {/* <Route path="/projects" element={<ProjectsPage />} /> */}
+        <Route path="/projects" element={<ProjectsPage />} />
       </Routes>
       </div>
     </>
