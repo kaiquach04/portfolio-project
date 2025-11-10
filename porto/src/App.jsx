@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import './styles.css'
+import './css/styles.css'
 import { Routes, Route, useLocation } from 'react-router-dom'
 import FrontPage from './LoadingPage/FrontPage.jsx'
 import About from './MainPage/AboutPage.jsx'

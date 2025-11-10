@@ -1,0 +1,184 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(0, 0, 0, 0.87);
+  background-color: #f0e5d1;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --layout-pad: 1rem;
+  --container: 1312px;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* ----- Boxes to stay within navbar ---- */
+
+.page-container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: var(--layout-pad);
+  padding-bottom: 16px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.page-container h1 {
+  font-family: "Courier Prime", Courier, monospace;
+  font-size: 48px;
+  margin-top: 0;
+  font-weight: 600;
+}
+
+.page-container h2 {
+  font-family: "Courier Prime", Courier, monospace;
+  font-size: 32px;
+  margin-top: 0;
+  font-weight: 500;
+}
+
+.page-container p{
+  font-family: "Courier Prime", Courier, monospace;
+  font-size: 24px;
+  line-height: normal;
+  max-width: 611px;
+}
+
+.with-navbar-offset {
+  padding-top: 101px;
+}
+
+.text-alignment{
+  line-height:50%;
+  max-width: 611px;
+}
+
+
+.narrow-column{
+  flex: 1 1 0;
+  min-width: 300px;
+  max-width: calc((var(--container) - 2rem) / 2);
+}
+
+.image-column {
+  margin-left: auto;
+  display: flex;
+  flex: 0 0 auto;
+}
+
+@media (max-width: 900px){
+  .narrow-column{
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
+
+.polaroid{
+  background-color: #D9D4C7;
+  padding: 1rem 1rem 4rem;
+  box-shadow: 5px 7px 4px #888;
+  margin: 0;
+  border-radius: 15px;
+  display: inline-block;
+  width: 100%;
+  max-width: 450px;
+}
+
+.polaroid img {
+  width: 100%;
+  height: auto;
+  max-height: 600px;
+}
+
+img {
+  height: auto;
+  display: block;
+  max-width: 100%;
+}
+
+figcaption {
+  color:#000000;
+  text-align: left;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 20px;
+}
+
+
+/* ----- Boxes to stay within navbar ---- */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: initial;
+}
+
+.center-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.large-button-trans {
+  background-color: transparent;
+  border: 2px solid #060303;
+  color: #000000;
+  padding: 10px 20px;
+  font-size: 40px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}

@@ -1,24 +1,21 @@
 import React, { useMemo, useState } from "react";
 import { Menu, X, Github, Linkedin, Instagram } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
-import "./Navbar.css";
-
+import "../css/Navbar.css";
 const buttonColors = [
-  { border: "#A28F7A", text: "#A28F7A" },
-  { border: "#f0d6d1", text: "#f0d6d1" },
-  { border: "#bae67e", text: "#bae67e" },
+  { border: "#D9C8AC", text: "#D9C8AC" },
 ];
 
 function Navbar() {
   const [open, setOpen] = useState(false);
-  const [hoveredItem, setHoveredItem] = useState(null);
+  const [hoveredItem = "/about", setHoveredItem] = useState("/about");
   const location = useLocation();
-
   const nav = useMemo(
     () => [
       { label: "About", href: "/about" },
       { label: "Projects", href: "/projects" },
-      { label: "Experience", href: "/experience" }
+      { label: "Experience", href: "/experience" },
+      { label: "Education", href: "/education"}
     ],
     []
   );
@@ -38,7 +35,7 @@ function Navbar() {
       <div className="navbar-container">
         <div className="navbar-content">
           {/* Left: Logo */}
-          <Link to="/" className="navbar-logo" aria-label="Kai Q">
+          <Link to="/about" className="navbar-logo" aria-label="Kai Q">
             <span className="logo-text">KQ</span>
           </Link>
 
@@ -58,8 +55,8 @@ function Navbar() {
                   onMouseEnter={() => setHoveredItem(n.href)}
                   className="nav-link"
                   style={{
-                    borderColor: isHighlighted ? colors.border : '#2b3240',
-                    color: isHighlighted ? colors.text : '#9da5b4'
+                    borderColor: isHighlighted ? colors.border : '#6F7E6B',
+                    color: isHighlighted ? colors.text : '#E9DBC4'
                   }}
                 >
                   {n.label}
@@ -70,13 +67,13 @@ function Navbar() {
 
           {/* Right: Social Icons */}
           <div className="navbar-socials">
-            <a href="https://github.com/kaiquach04" target="_blank" rel="noreferrer" className="social-link">
+            <a href="https://github.com/kaiquach04" target="_blank" rel="noreferrer" className="social-link git">
               <Github size={20} />
             </a>
-            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noreferrer" className="social-link">
+            <a href="https://linkedin.com/in/kai-quach" target="_blank" rel="noreferrer" className="social-link linked">
               <Linkedin size={20} />
             </a>
-            <a href="https://instagram.com/kaiquach_" target="_blank" rel="noreferrer" className="social-link">
+            <a href="https://instagram.com/kaiquach_" target="_blank" rel="noreferrer" className="social-link insta">
               <Instagram size={20} />
             </a>
           </div>
