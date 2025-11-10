@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import '../css/styles.css'
-
+import { TypeAnimation } from 'react-type-animation';
 function AboutPage() {
     return (
         <div className="page-container with-navbar-offset">
@@ -29,7 +29,24 @@ function AboutPage() {
             <div className='narrow-column image-column'>
                 <figure className='polaroid'>
                     <img src='../../public/me.png'/>
-                    <figcaption> gaueafh </figcaption>
+                    <figcaption> 
+                        <TypeAnimation
+                            sequence={[
+                                'Probably sleeping',
+                                5000,
+                                'Probably eating',
+                                5000,
+                                'Probably playing games',
+                                5000,
+                                'Probably coding',
+                                5000,
+                                'Probably listening to music',
+                                5000
+                            ]}
+                            speed={20}
+                            repeat={Infinity}
+                            />
+                    </figcaption>
                 </figure>
             </div>
         </div>
