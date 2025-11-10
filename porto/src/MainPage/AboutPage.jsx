@@ -2,8 +2,17 @@ import { useState } from 'react'
 import '../css/styles.css'
 import { TypeAnimation } from 'react-type-animation';
 import { put } from "@vercel/blob";
+
 function AboutPage() {
     const imageURL = "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/me.png";
+    const clientId = import.meta.env.spotify
+    const code = undefined;
+
+    if (!clientId) {
+        console.log("Key not found");
+    }
+
+
     return (
         <div className="page-container with-navbar-offset">
             <div className='narrow-column'>

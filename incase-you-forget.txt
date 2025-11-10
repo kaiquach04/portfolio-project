@@ -1,1 +1,3 @@
 npm run dev in the porto directory
+
+vercel dev
