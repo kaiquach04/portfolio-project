@@ -26,7 +26,14 @@ function AboutPage() {
                     iaculis iaculis odio. Phasellus rhoncus imperdiet nunc in faucibus.
                 </p>
             </div>
+            <div className='narrow-column image-column'>
+                <figure className='polaroid'>
+                    <img src='../../public/me.png'/>
+                    <figcaption> gaueafh </figcaption>
+                </figure>
+            </div>
         </div>
+
     )
 }
 

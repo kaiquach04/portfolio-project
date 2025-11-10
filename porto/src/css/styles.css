@@ -12,7 +12,7 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   --layout-pad: 1rem;
-  --container: 1280px;
+  --container: 1312px;
 }
 
 a {
@@ -35,8 +35,14 @@ html, body {
 .page-container {
   max-width: var(--container);
   margin: 0 auto;
-  padding: 0 var(--layout-pad);
+  padding: var(--layout-pad);
+  padding-bottom: 16px;
   box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+
+  flex-wrap: wrap;
+  justify-content: space-between;
 }
 
 .page-container h1 {
@@ -57,6 +63,7 @@ html, body {
   font-family: "Courier Prime", Courier, monospace;
   font-size: 24px;
   line-height: normal;
+  max-width: 611px;
 }
 
 .with-navbar-offset {
@@ -65,11 +72,57 @@ html, body {
 
 .text-alignment{
   line-height:50%;
-}
-.narrow-column{
-  width: 100%;
   max-width: 611px;
-  margin-right: auto;
+}
+
+
+.narrow-column{
+  flex: 1 1 0;
+  min-width: 300px;
+  max-width: calc((var(--container) - 2rem) / 2);
+}
+
+.image-column {
+  margin-left: auto;
+  display: flex;
+  flex: 0 0 auto;
+}
+
+@media (max-width: 900px){
+  .narrow-column{
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
+
+.polaroid{
+  background-color: #D9D4C7;
+  padding: 1rem 1rem 4rem;
+  box-shadow: 5px 7px 4px #888;
+  margin: 0;
+  border-radius: 15px;
+  display: inline-block;
+  width: 100%;
+  max-width: 450px;
+}
+
+.polaroid img {
+  width: 100%;
+  height: auto;
+  max-height: 600px;
+}
+
+img {
+  height: auto;
+  display: block;
+  max-width: 100%;
+}
+
+figcaption {
+  color:#000000;
+  text-align: left;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 20px;
 }
 
 
