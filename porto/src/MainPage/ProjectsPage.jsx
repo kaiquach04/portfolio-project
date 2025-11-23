@@ -3,7 +3,6 @@ import '../css/styles.css'
 import { TypeAnimation } from 'react-type-animation';
 import { put } from "@vercel/blob";
 function ProjectsPage() {
-    const imageURL = "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/me.png";
     return (
         <div className="page-container with-navbar-offset">
             <div className='narrow-column'>
