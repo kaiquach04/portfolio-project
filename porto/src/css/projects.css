@@ -1,0 +1,31 @@
+.projects-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.project-container {
+  background-color: #D9D4C7;
+  padding: 1.5rem;
+  box-shadow: 5px 7px 4px #888;
+  border: 2px solid;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 450px;
+  transition: border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.project-container a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+  display: block;
+}
+
+.project-container h3 {
+  margin: 0 0 0.5rem 0;
+}
+
+.project-container p {
+  margin: 0;
+}

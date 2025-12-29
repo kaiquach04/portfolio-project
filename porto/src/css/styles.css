@@ -30,7 +30,7 @@ html, body {
   overflow-x: hidden;
 }
 
-/* ----- Boxes to stay within navbar ---- */
+/* ----- Boxes to stay within AboutPage ---- */
 
 .page-container {
   max-width: var(--container);
@@ -126,7 +126,9 @@ figcaption {
 }
 
 
-/* ----- Boxes to stay within navbar ---- */
+/* ----- Boxes to stay within AboutPage ---- */
+
+
 button {
   border-radius: 8px;
   border: 1px solid transparent;

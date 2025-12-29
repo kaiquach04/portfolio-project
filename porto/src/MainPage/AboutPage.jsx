@@ -17,8 +17,8 @@ function AboutPage() {
                 </div>
                 <p>
                     I'm Kai Quach, an undergraduate student in Computer Science with a minor in Cybersecurity at Iowa
-                    State University. My current focus in my career is software engineering and cybersecurity, but I'd love to learn more about
-                    embedded systems. Right now, I am strengthening my skills in backend development while slowly expanding that into
+                    State University. My current focus in my career is Software Engineering and Cybersecurity, but I'd love to learn more about
+                    embedded systems or AI. Right now, I am strengthening my skills in backend development while slowly expanding that into
                     full-stack work, especially improving my frontend skills to become more versatile.
                 </p>
                 <p>
