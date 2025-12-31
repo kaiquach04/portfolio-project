@@ -6,11 +6,12 @@ const buttonColors = [
   { border: "#000000ff", text: "#000000ff" },
 ];
 function ProjectsPage() {
+
     const [hoveredItem, setHoveredItem] = useState(null);
     const projects = useMemo(
         () => [
-            { title: "Project 1", description: "Example project", gitLink: "", img: "", href: "/project-1"},
-            { title: "Project 2", description: "Example project", gitLink: "", img: "", href: "/project-2"},
+            { title: "Project 1", description: "Example project", gitLink: "", img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", href: "/project-1"},
+            { title: "Project 2", description: "Example project", gitLink: "", img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", href: "/project-2"},
         ],
         []
     );
@@ -52,6 +53,7 @@ function ProjectsPage() {
                                     color: isHighlighted ? colors.text : '#000000ff'
                                 }}
                             >
+                                <img src={n.img} />
                                 <h3>{n.title}</h3>
                                 <p>{n.description}</p>
                             </Link>
