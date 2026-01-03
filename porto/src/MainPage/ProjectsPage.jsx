@@ -12,6 +12,8 @@ function ProjectsPage() {
         () => [
             { title: "Project 1", description: "Example project", gitLink: "", img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", href: "/project-1"},
             { title: "Project 2", description: "Example project", gitLink: "", img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", href: "/project-2"},
+            { title: "Project 3", description: "Example project", gitLink: "", img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", href: "/project-3"},
+            { title: "Project 4", description: "Example project", gitLink: "", img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", href: "/project-4"},
         ],
         []
     );
@@ -26,8 +28,7 @@ function ProjectsPage() {
     })
     
     return (
-        <div className="page-container with-navbar-offset">
-            <div className='narrow-column'>
+        <div className="container-max-width with-navbar-offset">
                 <div className='text-alignment'>
                     <h1>
                         Projects
@@ -61,7 +62,6 @@ function ProjectsPage() {
                         );
                     })}
                 </div>
-            </div>
         </div>
 
     )
