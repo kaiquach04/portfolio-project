@@ -3,7 +3,7 @@ import '../css/styles.css'
 import '../css/projects.css'
 import { Link, useLocation } from "react-router-dom";
 const buttonColors = [
-  { border: "#000000ff", text: "#000000ff" },
+  { border: "#6F7E6B", text: "#000000ff" },
 ];
 function ProjectsPage() {
 

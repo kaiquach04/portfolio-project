@@ -1,18 +1,25 @@
 .projects-wrapper {
-  display: flex;
-  gap: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 30px;
 }
 
 .project-container {
   background-color: #D9D4C7;
   padding: 15px;
+  margin: 0 0 1rem 0;
   box-shadow: 5px 7px 4px #888;
   border: 2px solid;
   border-radius: 25px;
-  max-width: 620px;
-  transition: border-color 0.3s ease;
-  max-height: 450px;
+  transition: all 0.3s ease;
   cursor: pointer;
+  overflow: visible;
+}
+
+.project-container:hover {
+  transform: translateY(-8px);
+  box-shadow: 8px 12px 8px #888;
+  border-width: 3px;
 }
 
 .project-container a {
@@ -30,7 +37,8 @@
 }
 
 .project-container img {
-  max-width: 420px;
-  max-height: 240px;
+  max-width: 100%;
+  height: auto;
   border-radius: 25px;
+  display: block;
 }
