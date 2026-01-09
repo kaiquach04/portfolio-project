@@ -8,6 +8,7 @@ const buttonColors = [
 ];
 function ProjectsPage() {
     const [hoveredItem, setHoveredItem] = useState(null);
+    const location = useLocation();
     const projects = useMemo( () => projectsData,[] );
 
     const projAccents = projects.map((item, idx) => {
@@ -42,11 +43,12 @@ function ProjectsPage() {
                         >
                             <Link
                                 to={n.href}
+                                state={{ backgroundLocation: location }}
                                 style={{
                                     color: isHighlighted ? colors.text : '#000000ff'
                                 }}
                             >
-                                <img src={n.img} />
+                                <img src={n.img} alt={'${n.title} preview'}/>
                                 <h3>{n.title}</h3>
                                 <p>{n.description}</p>
 

@@ -9,7 +9,7 @@ const buttonColors = [
 
 function Navbar() {
   const [open, setOpen] = useState(false);
-  const [hoveredItem, setHoveredItem] = useState("/about");
+  const [hoveredItem, setHoveredItem] = useState(null);
   const location = useLocation();
   const nav = useMemo(
     () => [
