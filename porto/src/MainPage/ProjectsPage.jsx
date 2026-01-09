@@ -2,21 +2,13 @@ import { useState, useMemo } from 'react'
 import '../css/styles.css'
 import '../css/projects.css'
 import { Link, useLocation } from "react-router-dom";
+import { projectsData } from '../data/projectsData';
 const buttonColors = [
   { border: "#6F7E6B", text: "#000000ff" },
 ];
 function ProjectsPage() {
-
     const [hoveredItem, setHoveredItem] = useState(null);
-    const projects = useMemo(
-        () => [
-            { title: "Project 1", description: "Example project", gitLink: "", img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", href: "/project-1"},
-            { title: "Project 2", description: "Example project", gitLink: "", img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", href: "/project-2"},
-            { title: "Project 3", description: "Example project", gitLink: "", img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", href: "/project-3"},
-            { title: "Project 4", description: "Example project", gitLink: "", img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", href: "/project-4"},
-        ],
-        []
-    );
+    const projects = useMemo( () => projectsData,[] );
 
     const projAccents = projects.map((item, idx) => {
         const colorIndex = idx % buttonColors.length;
@@ -26,7 +18,7 @@ function ProjectsPage() {
             isHovered: hoveredItem === item.href,
         }
     })
-    
+
     return (
         <div className="container-max-width with-navbar-offset">
                 <div className='text-alignment'>
@@ -57,6 +49,7 @@ function ProjectsPage() {
                                 <img src={n.img} />
                                 <h3>{n.title}</h3>
                                 <p>{n.description}</p>
+
                             </Link>
                         </div>
                         );
