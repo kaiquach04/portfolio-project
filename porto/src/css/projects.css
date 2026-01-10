@@ -50,7 +50,7 @@
 .overlay {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.45);
+  background: #f0e5d1;
   backdrop-filter: blur(4px);
   display: flex;
   align-items: center;
@@ -71,7 +71,33 @@
   cursor: pointer;
 }
 
+.sheet {
+  background: #2d382d;
+  border-radius: 12px;
+  max-width: 960px;
+  width: 100%;
+  padding: 32px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  position: relative;
+}
 
+.image {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.header {
+  margin: 0;
+  margin-bottom: 8px;
+  color:#fff;
+}
+
+.meta {
+  color: #fff;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
 
 
 /* --- ProjectOverlay --- */
