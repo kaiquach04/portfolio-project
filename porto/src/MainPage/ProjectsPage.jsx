@@ -50,7 +50,7 @@ function ProjectsPage() {
                             >
                                 <img src={n.img} alt={'${n.title} preview'}/>
                                 <h3>{n.title}</h3>
-                                <p>{n.description}</p>
+                                <p>{n.short_description}</p>
 
                             </Link>
                         </div>

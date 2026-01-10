@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { projectsData } from '../data/projectsData';
 import "../css/projects.css"
-
+import "../css/styles.css"
 export default function ProjectOverlay() {
   const { slug } = useParams();
   const navigate = useNavigate();
@@ -24,15 +24,23 @@ export default function ProjectOverlay() {
 
   return (
     <div className="overlay" onClick={handleClose} role="presentation">
-      <button className='close' onClick={handleClose}>Close</button>
       <div className='sheet' onClick={(e) => e.stopPropagation()} role="dialog" aria-modal="true" aria-label={`${project.title} details`}>
+        <div className="buttons-header">
+          <button href="/projects" type="button"className='close' onClick={handleClose}>
+            Close
+            <span className="arrow-icon">&larr;</span>
+          </button>
+          <button href="/projects" type="button"className='github' onClick={handleClose}>Github</button>
+        </div>
+        <h1 className='header'>{project.title}</h1>
+        <div>
         <img src={project.img} alt={`${project.title} preview`} className='image' />
-        <h2 className='header'>{project.title}</h2>
-        <p className='meta'>{project.description}</p>
+        <p className='meta'>{project.long_description}</p>
         <div style={{ display: 'flex', gap: '12px', marginTop: '8px' }}>
           <a href={project.gitLink || '#'} target="_blank" rel="noreferrer" style={{ textDecoration: 'underline' }}>GitHub</a>
           <a href="#" style={{ textDecoration: 'underline' }}>Live Demo</a>
           <a href="/projects" style={{ textDecoration: 'underline' }}>Back to Projects</a>
+        </div>
         </div>
       </div>
     </div>
