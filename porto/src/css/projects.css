@@ -180,10 +180,14 @@
   margin-bottom: 1.5rem;
 }
 
-.meta {
+.long-description {
   color: #E9DBC4;
   margin-top: 0;
   margin-bottom: 16px;
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  word-wrap: break-word;
+  white-space: pre-wrap;
 }
 
 /* --- ProjectOverlay --- */

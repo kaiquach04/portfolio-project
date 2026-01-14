@@ -37,7 +37,7 @@ export default function ProjectOverlay() {
         <h1 className='header'>{project.title}</h1>
         <div>
         <img src={project.img} alt={`${project.title} preview`} className='image' />
-        <p className='meta'>{project.long_description}</p>
+        <p className='long-description'>{project.long_description}</p>
         </div>
       </div>
     </div>
