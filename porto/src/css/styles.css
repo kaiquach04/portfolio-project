@@ -6,7 +6,7 @@
   color-scheme: light dark;
   color: rgba(0, 0, 0, 0.87);
   background-color: #f0e5d1;
-
+  
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -26,6 +26,7 @@ a:hover {
 html, body {
   margin: 0;
   padding: 0;
+  scroll-padding-top: 80px;
   overflow-x: hidden;
 }
 

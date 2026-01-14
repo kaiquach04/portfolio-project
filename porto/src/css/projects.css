@@ -31,10 +31,13 @@
 
 .project-container h3 {
   margin: 0 0 0.5rem 0;
+  padding-top: 10px;
+  font-size: 24px;
 }
 
 .project-container p {
   margin: 0;
+  font-size: 20px;
 }
 
 .project-container img {
@@ -43,6 +46,7 @@
   border-radius: 25px;
   display: block;
 }
+
 /* --- ProjectPage --- */
 
 /* --- ProjectOverlay --- */
@@ -52,13 +56,16 @@
   background: #f0e5d1;
   backdrop-filter: blur(4px);
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
   padding: 2rem;
   z-index: 9999;
+  overflow-y: auto;
+  padding-top: 30px;
 }
 
 .close {
+  display:flex;
   position: fixed;
   top: 20px;
   left: 24px;
@@ -71,23 +78,24 @@
   cursor: pointer;
 }
 
-.arrow-icon {
-  position: absolute;
-  top: 50%;
-  left: 10px;
-  transform: translateY(-50%);
-  transition: transform 0.3s ease;
-}
 
-.arrow-icon:hover::after {
-    transform: translateY(-50%) translateX(5px);
-}
 .close:hover {
   border-color: #9c9ab3;
   color: #9c9ab3;
   transition: color 0.25s, border-color 0.25s;
 }
 
+.arrow-icon {
+  margin-right: 5px;
+  margin-left: -10px;
+  margin-top: 1px;
+}
+
+.box-icon {
+  margin-top: 2px;
+  margin-left: 2px;
+  margin-bottom: -0.5px;
+}
 .github {
   position: fixed;
   top: 20px;
@@ -160,6 +168,7 @@
   font-family: "Courier Prime", Courier, monospace;
   font-size: 50px;
   margin-bottom: 8px;
+  margin-top: 20px;
   color:#E9DBC4;
 }
 
