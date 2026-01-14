@@ -1,21 +1,22 @@
-import React, { useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { Menu, X, Github, Linkedin, Instagram } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import "../css/Navbar.css";
+
 const buttonColors = [
   { border: "#D9C8AC", text: "#D9C8AC" },
 ];
 
 function Navbar() {
   const [open, setOpen] = useState(false);
-  const [hoveredItem = "/about", setHoveredItem] = useState("/about");
+  const [hoveredItem, setHoveredItem] = useState(null);
   const location = useLocation();
   const nav = useMemo(
     () => [
       { label: "About", href: "/about" },
       { label: "Projects", href: "/projects" },
       { label: "Experience", href: "/experience" },
-      { label: "Education", href: "/education"}
+      { label: "Education", href: "/education" }
     ],
     []
   );
@@ -32,8 +33,8 @@ function Navbar() {
 
   return (
     <header className="navbar-header">
-      <div className="navbar-container">
-        <div className="navbar-content">
+      <div className="container-max-width">
+        <div className="navbar-inner">
           {/* Left: Logo */}
           <Link to="/about" className="navbar-logo" aria-label="Kai Q">
             <span className="logo-text">KQ</span>
@@ -68,13 +69,13 @@ function Navbar() {
           {/* Right: Social Icons */}
           <div className="navbar-socials">
             <a href="https://github.com/kaiquach04" target="_blank" rel="noreferrer" className="social-link git">
-              <Github size={20} />
+              <Github size={25} />
             </a>
             <a href="https://linkedin.com/in/kai-quach" target="_blank" rel="noreferrer" className="social-link linked">
-              <Linkedin size={20} />
+              <Linkedin size={25} />
             </a>
             <a href="https://instagram.com/kaiquach_" target="_blank" rel="noreferrer" className="social-link insta">
-              <Instagram size={20} />
+              <Instagram size={25} />
             </a>
           </div>
 
@@ -99,8 +100,8 @@ function Navbar() {
                   onMouseEnter={() => setHoveredItem(n.href)}
                   className="mobile-nav-link"
                   style={{
-                    borderColor: isHighlighted ? colors.border : '#2b3240',
-                    color: isHighlighted ? colors.text : '#9da5b4'
+                    borderColor: isHighlighted ? colors.border : '#6F7E6B',
+                    color: isHighlighted ? colors.text : '#E9DBC4'
                   }}
                 >
                   {n.label}
