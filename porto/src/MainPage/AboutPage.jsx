@@ -29,7 +29,7 @@ function AboutPage() {
                 </div>
 
                 <figure className='polaroid'>
-                    <img src={imageURL} alt='Picture of Kai'/>
+                    <img src={imageURL} alt='Picture of me'/>
                     <figcaption> 
                         <TypeAnimation
                             sequence={[

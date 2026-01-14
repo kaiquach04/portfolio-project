@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { Menu, X, Github, Linkedin, Instagram } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import "../css/Navbar.css";
