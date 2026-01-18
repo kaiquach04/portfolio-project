@@ -3,7 +3,8 @@ import './css/styles.css'
 import { Routes, Route, useLocation } from 'react-router-dom'
 import FrontPage from './LoadingPage/FrontPage.jsx'
 import About from './MainPage/AboutPage.jsx'
-import Navbar from './MainPage/Navbar.jsx'
+import Navbar from './assets/Navbar.jsx'
+import Footer from './assets/Footer.jsx'
 import ProjectsPage from './MainPage/ProjectsPage.jsx'
 import ProjectOverlay from './MainPage/ProjectOverlay.jsx';
 function App() {
@@ -31,6 +32,7 @@ function App() {
         </Routes>
       )}
       </div>
+      <Footer />
     </>
   )
 }
