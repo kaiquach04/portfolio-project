@@ -32,7 +32,7 @@ function App() {
         </Routes>
       )}
       </div>
-      <Footer />
+      {shouldShowNavbar && <Footer />}
     </>
   )
 }

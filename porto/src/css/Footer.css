@@ -7,7 +7,6 @@
   bottom: 0;
   left: 0;
   z-index: 40;
-
 }
 
 .footer-logo {
@@ -38,9 +37,13 @@
 }
 
 .footer-trademark {
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   color: #E9DBC4;
   font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Roboto', sans-serif;
 }
 
 .digital-clock {

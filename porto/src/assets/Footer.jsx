@@ -18,9 +18,11 @@ function Footer () {
           {/* Center: Name & Copyright */}
           <div className="footer-center">
             <span className="footer-name">KAI QUACH</span>
-            <DigitalClock />
-            <span className="footer-trademark">© 2026</span>
             
+            <div className="footer-trademark"> 
+              <DigitalClock />
+              <span> © 2026 </span>
+            </div>
           </div>
 
           {/* Right: Social Icons */}
