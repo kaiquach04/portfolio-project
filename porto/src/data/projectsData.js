@@ -40,4 +40,21 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
         img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", 
         href: "/projects/project-4", 
     },
+    { 
+        title: "Project 4", 
+        short_description: "Example project",
+        long_description: "This is a longer description for project 4, providing more details about the project's features and technologies used.",
+        gitLink: "", 
+        img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", 
+        href: "/projects/project-4", 
+    },
+    { 
+        title: "Project 4", 
+        short_description: "Example project",
+        long_description: "This is a longer description for project 4, providing more details about the project's features and technologies used.",
+        gitLink: "", 
+        img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", 
+        href: "/projects/project-4", 
+    },
+
 ];

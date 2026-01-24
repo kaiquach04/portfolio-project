@@ -6,10 +6,11 @@ import { projectsData } from '../data/projectsData';
 const buttonColors = [
   { border: "#6F7E6B", text: "#000000ff" },
 ];
+
 function ProjectsPage() {
     const [hoveredItem, setHoveredItem] = useState(null);
     const location = useLocation();
-    const projects = useMemo( () => projectsData,[] );
+    const projects = useMemo( () => projectsData, []);
 
     const projAccents = projects.map((item, idx) => {
         const colorIndex = idx % buttonColors.length;

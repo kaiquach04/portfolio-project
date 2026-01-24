@@ -2,10 +2,9 @@ import React from 'react';
 import { Github, Linkedin, Instagram, Mail, Phone } from "lucide-react";
 import '../css/Footer.css';
 import '../css/Navbar.css';
-import logo from '../../public/smileidrew.png'
 import DigitalClock from './DigitalClock';
 function Footer () {
-
+  const logo = "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/smileidrew.png"
   return (
     <footer className="footer">
       <div className="container-max-width">

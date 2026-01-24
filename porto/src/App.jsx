@@ -7,6 +7,7 @@ import Navbar from './assets/Navbar.jsx'
 import Footer from './assets/Footer.jsx'
 import ProjectsPage from './MainPage/ProjectsPage.jsx'
 import ProjectOverlay from './MainPage/ProjectOverlay.jsx';
+import ExperiencePage from './MainPage/ExperiencePage.jsx';
 function App() {
   document.title = 'Kai Quach | Portfolio'
   const [showNavbar, setShowNavbar] = useState(false);
@@ -18,12 +19,13 @@ function App() {
   return (
     <>
     {shouldShowNavbar && <Navbar />}
-    <div className="app-container">
+    <div className="app-container" style={{ paddingTop: '101px' }}>
       <Routes location = {backgroundLocation || location}>
         <Route path="/" element={<FrontPage onNavbarToggle={setShowNavbar} />} />
         <Route path="/about" element={<About />} />
         <Route path="/projects" element={<ProjectsPage />} />
         <Route path="/projects/:slug" element={<ProjectOverlay />} />
+        <Route path="/experience" element={<ExperiencePage />} />
       </Routes>
 
       {backgroundLocation && (
