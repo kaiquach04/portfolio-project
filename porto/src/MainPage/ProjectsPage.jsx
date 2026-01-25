@@ -49,7 +49,24 @@ function ProjectsPage() {
                                     color: isHighlighted ? colors.text : '#000000ff'
                                 }}
                             >
-                                <img src={n.img} alt={'${n.title} preview'}/>
+                                {n.hoverImg ? (
+                                    <video
+                                      src={n.hoverImg}
+                                      muted
+                                      loop
+                                      playsInline
+                                      poster={n.img}
+                                      onMouseEnter={e => e.currentTarget.play()}
+                                      onMouseLeave={e => e.currentTarget.pause()}
+                                      style={{ width: '100%', borderRadius: 25, display: 'block' }}
+                                    />
+                                ) : (
+                                    <img
+                                        src={isHighlighted && n.hoverImg ? n.hoverImg : n.img}
+                                        alt={`${n.title} preview`}
+                                    />
+                                )
+                                }
                                 <h3>{n.title}</h3>
                                 <p>{n.short_description}</p>
                             </Link>

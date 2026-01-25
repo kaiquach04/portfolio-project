@@ -8,24 +8,26 @@ import Footer from './assets/Footer.jsx'
 import ProjectsPage from './MainPage/ProjectsPage.jsx'
 import ProjectOverlay from './MainPage/ProjectOverlay.jsx';
 import ExperiencePage from './MainPage/ExperiencePage.jsx';
+import EducationPage from './MainPage/EducationPage.jsx';
+
 function App() {
   document.title = 'Kai Quach | Portfolio'
   const [showNavbar, setShowNavbar] = useState(false);
   const location = useLocation();
   const shouldShowNavbar = location.pathname !== '/' || showNavbar;
-
   const backgroundLocation = location.state && location.state.backgroundLocation;
 
   return (
     <>
     {shouldShowNavbar && <Navbar />}
-    <div className="app-container" style={{ paddingTop: '101px' }}>
+    <div className="app-container">
       <Routes location = {backgroundLocation || location}>
         <Route path="/" element={<FrontPage onNavbarToggle={setShowNavbar} />} />
         <Route path="/about" element={<About />} />
         <Route path="/projects" element={<ProjectsPage />} />
         <Route path="/projects/:slug" element={<ProjectOverlay />} />
         <Route path="/experience" element={<ExperiencePage />} />
+        <Route path="/education" element={<EducationPage/>} />
       </Routes>
 
       {backgroundLocation && (
