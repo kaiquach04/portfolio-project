@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import '../css/styles.css'
 import '../css/Navbar.css'
 import { TypeAnimation } from 'react-type-animation';

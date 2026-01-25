@@ -2,7 +2,7 @@ import '../css/education.css'
 import '../css/styles.css'
 import { useState, useMemo } from 'react';
 import { educationData } from '../data/educationData';
-import { Link, useLocation } from "react-router-dom";
+import { useLocation } from "react-router-dom";
 const buttonColors = [
   { border: "#6F7E6B", text: "#000000ff" },
 ];
@@ -20,6 +20,7 @@ function EducationPage(){
             isHovered: hoveredItem === item.href,
         }
     })
+
     return (
         <div className="container-max-width with-navbar-offset">
             <div className='text-alignment'>
