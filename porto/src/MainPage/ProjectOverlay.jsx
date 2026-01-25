@@ -33,7 +33,18 @@ export default function ProjectOverlay() {
           <FaLongArrowAltLeft className='arrow-icon' size={20}/>
             Back to Projects
           </button>
-          <a href={project.gitLink || "#"} target="_blank" type="button"className='github' onClick={handleClose}>Github <BsBoxArrowUpRight size={15} className='box-icon'/></a>
+          <div className="button-group">
+            {project.gitLink && (
+              <a href={project.gitLink} target="_blank" rel="noopener noreferrer" type="button" className='github'>
+                Github <BsBoxArrowUpRight size={15} className='box-icon'/>
+              </a>
+            )}
+            {project.demoLink && (
+              <a href={project.demoLink} target="_blank" rel="noopener noreferrer" type="button" className='github'>
+                Demo <BsBoxArrowUpRight size={15} className='box-icon'/>
+              </a>
+            )}
+          </div>
         </div>
         <h1 className='header'>{project.title}</h1>
         <div>
@@ -53,6 +64,7 @@ export default function ProjectOverlay() {
             src={project.img}
             alt={`${project.title} preview`}
             className='image'
+            style={{width: project.imageWidth || '80%'}}
           />
         )}
         <p className='long-description'>{project.long_description}</p>

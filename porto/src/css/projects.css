@@ -196,4 +196,15 @@
   white-space: pre-wrap;
 }
 
+.button-group {
+  display: flex;
+  gap: 1rem;
+  position: fixed;
+  top: 20px;
+  right: 24px;
+}
+
+.button-group .github {
+  position: static;
+}
 /* --- ProjectOverlay --- */

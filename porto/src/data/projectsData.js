@@ -26,13 +26,22 @@ This portfolio is a living project that will continue to evolve as I grow my ski
         href: "/projects/portfolio",
     },
     { 
-        title: "Principal's Codejam", 
-        short_description: "Example project",
+        title: "Principal's Codejam - Trustee Portal", 
+        short_description: "A proof of concept trustee portal designed to centralize documents and guidance for individuals managing affairs after the loss of a family member",
         long_description: `
+Principal's CodeJam is an internal hackathon hosted by Principal Financial Group, where small teams build and present a functional solution within a limited time frame. Our team developed a proof of concept trustee portal aimed at supporting individuals who are navigating the administrative and documentation challenges that often arise after the loss of a family member.
+
+The concept focused on reducing confusion during a difficult time by providing a single, centralized space for important resources. The portal included a dedicated landing page with FAQs and guidance, along with a secure trustee portal where users could upload, organize, and access important documents in one place.
+
+From a technical perspective, the project emphasized security, reliability, and clarity. We implemented a serverless backend using AWS Lambda and Amazon S3 to handle document uploads and long-term storage, while a React and Next.js frontend provided a straightforward user experience aligned with Principal's design system.
+
+My primary contributions involved file handling and creating the landing page. I worked on backend logic for document uploads and storage, as well as designing and implementing the front page to ensure users could quickly understand the purpose of the platform and navigate next steps.
+
+Our project was selected as a CodeJam finalist, recognizing both the techinical execution and thoughtfulness of the solution. This experience strengthened my interest in building backend systems and features that prioritize clarity and usability.
         `, 
         gitLink: "", 
-        img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", 
-        href: "/projects/CyTrack", 
+        img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/princopal-codejam.png", 
+        href: "/projects/codejam", 
     },
     { 
         title: "CyTrack - School Project", 
@@ -43,18 +52,15 @@ CyTrack is a full-stack Android-based fitness tracking app developed by a four-p
 My primary role on the project was backend development. Using SpringBoot and a SQL database, I helped design and implement RESTful APIs to support user accounts, workout tracking, and social features. Beyond standard CRUD functionality, the backend supports real-time features such as friend interactions, notifications, and messaging using WebSockets. Although my focus was backend-oriented, I worked very closely with the frontend team to ensure seamless integration across the application.
 
 This project strengthened my experience working in a team-based full-stack environment while deepening my interest in backend and systems-focused development.
+
+To see the demo check out the button at the top right.
         `, 
-        gitLink: "", 
-        img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", 
-        href: "/projects/project-4", 
-    },
-    { 
-        title: "Project 4", 
-        short_description: "Example project",
-        long_description: "This is a longer description for project 4, providing more details about the project's features and technologies used.",
-        gitLink: "", 
-        img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", 
-        href: "/projects/project-4", 
+        gitLink: "https://github.com/kaiquach04/CyTrack", 
+        img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/cytrack.png",
+        hoverImg: "",
+        href: "/projects/CyTrack",
+        demoLink: "https://www.youtube.com/watch?v=g0TwtRNFh6w&list=PL6BdlkdKLEB9U0F4VMXt6Ck7DX6TAdupE&index=43", 
+        imageWidth: "50%"
     },
     { 
         title: "Project 4", 
