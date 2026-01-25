@@ -2,7 +2,7 @@ export const projectsData = [
     { 
         title: "Raspberry Powered E-Ink Dashboard", 
         short_description: "A Raspberry Pi dashboard displaying Spotify playback and Google Calendar events",
-        long_description: "This is an example project used to demonstrate the portfolio layout. It showcases various features and functionalities that can be implemented in a real-world application.",
+        long_description: "WIP",
         gitLink: "", 
         img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/e-ink-img.jpg", 
         hoverImg:"",
@@ -63,12 +63,21 @@ To see the demo check out the button at the top right.
         imageWidth: "50%"
     },
     { 
-        title: "Project 4", 
-        short_description: "Example project",
-        long_description: "This is a longer description for project 4, providing more details about the project's features and technologies used.",
-        gitLink: "", 
-        img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/patr.jpg", 
+        title: "AI-Assisted Clothing Website", 
+        short_description: "A two-person, full-stack web application built as a course final, featuring a React frontend, RESTful backend, and a lightweight AI assistant integration",
+        long_description: `
+This project was developed as a final course assignment by a two-person team focused on building a complete full-stack web application using modern web technologies. The project takes the form of a clothing retail website.
+
+The frontend was built with React, while the backend was implemented using Node.js and RESTful APIs, with MongoDB used for data storage. The system supports core functionality such as product browsing and core user interactions. My primary contributions focused on backend development, including API design, data modeling, and server-side logic, along with contributing to several frontend pages.
+
+One key component of the project was the integration of a simple AI-powered helper using a Hugging Face model. This component was intentionally lightweight and implemented primarily to demonstrate integration of an external AI service rather than to provide contextual understanding of the site. The AI functionality was primarily implemented by my teammate.
+
+This project represented my first experience with collaboration, system integration, and practical full-stack development within an academic setting. While the application itself was straightforward, it reinforced my interest in backend development and strengthened my experience designing RESTful services, coordinating frontend and backend development, and working effectively in a small team environment.
+        `,
+        gitLink: "https://github.com/kaiquach04/319_Final", 
+        img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/croc.png", 
         href: "/projects/project-4", 
+        imageWidth: "60%",
     },
 
 ];
