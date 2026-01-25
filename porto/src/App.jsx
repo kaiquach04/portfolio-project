@@ -11,7 +11,7 @@ import ExperiencePage from './MainPage/ExperiencePage.jsx';
 import EducationPage from './MainPage/EducationPage.jsx';
 
 function App() {
-  document.title = 'Kai Quach | Portfolio'
+  document.title = 'Kai Quach | Software Engineer'
   const [showNavbar, setShowNavbar] = useState(false);
   const location = useLocation();
   const shouldShowNavbar = location.pathname !== '/' || showNavbar;
