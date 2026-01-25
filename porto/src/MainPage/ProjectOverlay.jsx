@@ -25,6 +25,7 @@ export default function ProjectOverlay() {
   const handleClose = () => navigate(-1);
   const mediaSrc = project.hoverImg
   const isVideo = !!mediaSrc && /\.(mp4|webm)$/i.test(mediaSrc);
+  
   return (
     <div className="overlay" onClick={handleClose} role="presentation">
       <div className='sheet' onClick={(e) => e.stopPropagation()} role="dialog" aria-modal="true" aria-label={`${project.title} details`}>
