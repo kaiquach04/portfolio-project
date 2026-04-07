@@ -1,10 +1,24 @@
 export const projectsData = [
     { 
+        title: "DigiClips", 
+        short_description: "A Senior design project",
+        long_description: `
+For my senior design class, I am working in a team of four where we work with our clients, DigiClips. As of right now, I am currently working on 2FA, which 
+involves using the WebAuthn API allowing me to use hardware biometrics/passkey to authorize the users. I have also worked on refining the administrative
+dashboard to give the client better visibility into user authentication logs. Balancing high-level security with ease of use, I focused on ensuring the 2FA
+implementation met the specific compliance needs of DigiClips while keeping the onboarding process frictionless for their end-users
+        `,
+        gitLink: "", 
+        img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/dwasdz.png", 
+        hoverImg:"https://jv5paewbp3890ocv.public.blob.vercel-storage.com/digiclips.mp4",
+        href: "/projects/digiclips", 
+    },
+    { 
         title: "Raspberry Powered E-Ink Dashboard", 
         short_description: "A Raspberry Pi dashboard displaying Spotify playback and Google Calendar events",
-        long_description: "WIP",
-        gitLink: "", 
-        img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/e-ink-img.jpg", 
+        long_description: `Developed a low-power, always-on dashboard using a Raspberry Pi and a 7.3-inch Pimoroni Inky Impression display. I worked on a modular Python architecture, separating the API logic for Google Calendar and Spotify from the rendering engine. I also implemented hardware-level mode switching using gpiod, allowing users to toggle between calendar and media views via physical buttons.`,
+        gitLink: "https://github.com/kaiquach04/eink-display", 
+        img: "https://jv5paewbp3890ocv.public.blob.vercel-storage.com/dawdas.jpg", 
         hoverImg:"",
         href: "/projects/e-ink-display", 
     },
